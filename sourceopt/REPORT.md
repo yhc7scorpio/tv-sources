@@ -1,11 +1,11 @@
 # 源择优报告
 
-生成时间：2026-12-30T00:44:01+00:00
+生成时间：2026-12-31T00:30:03+00:00
 
 ## 当前生效
 
-- **电影聚合**：`qist/tvbox` / `0825.json` — 分数 0.981
-- **网络直播**：`vbskycn/iptv` / `tv/iptv4.m3u` — 分数 0.925
+- **电影聚合**：`qist/tvbox` / `0825.json` — 分数 0.980
+- **网络直播**：`vbskycn/iptv` / `tv/iptv4.m3u` — 分数 0.922
 
 ## 本次排名
 
@@ -13,9 +13,9 @@
 
 | # | 仓库 | 详情 | 分数 |
 |---|---|---|---|
-| 1 | `qist/tvbox` | sites=135 spider_ok=1.00 form=single | 0.981 |
+| 1 | `qist/tvbox` | sites=135 spider_ok=1.00 form=single | 0.980 |
 | 2 | `Lightconer/tvbox-ysc-config` | sites=48 spider_ok=0.50 form=multi | 0.853 |
-| 3 | `mrgaoshuiquan/tvbox-config` | sites=52 spider_ok=1.00 form=single | 0.693 |
+| 3 | `mrgaoshuiquan/tvbox-config` | sites=52 spider_ok=1.00 form=single | 0.695 |
 | 4 | `gaotianliuyun/gao` | sites=135 spider_ok=1.00 form=single | 0.617 |
 
 > ✅ 已切换：同一源，刷新内容
@@ -24,14 +24,14 @@
 
 | # | 仓库 | 详情 | 分数 |
 |---|---|---|---|
-| 1 | `Supprise0901/TVBox_live` | channels=719 alive=1.0(8抽样) | 0.926 |
-| 2 | `vbskycn/iptv` | channels=309 alive=0.875(8抽样) | 0.884 |
-| 3 | `CCSH/IPTV` | channels=4946 alive=0.875(8抽样) | 0.879 |
+| 1 | `vbskycn/iptv` | channels=298 alive=1.0(8抽样) | 0.922 |
+| 2 | `Supprise0901/TVBox_live` | channels=725 alive=0.875(8抽样) | 0.882 |
+| 3 | `CCSH/IPTV` | channels=4912 alive=0.875(8抽样) | 0.879 |
 | 4 | `fanmingming/live` | channels=94 alive=None(0抽样) | 0.664 |
 | 5 | `YanG-1989/m3u` | channels=123 alive=0.375(8抽样) | 0.551 |
-| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.411 |
+| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.410 |
 
-> ⏸ 保持不动：保持现有（新 0.926 需超过 1.064 才换）
+> ✅ 已切换：同一源，刷新内容
 
 ### 本轮不可用
 
